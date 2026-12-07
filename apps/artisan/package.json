@@ -17,7 +17,7 @@
     "art:brief": "node --experimental-strip-types --no-warnings scripts/art-brief.mjs"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "@pathfinder/brand": "workspace:*",
@@ -25,17 +25,17 @@
     "@pathfinder/config": "workspace:*"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^22.20.5",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.0",
     "tailwindcss": "^4",
     "typescript": "~6.0.3",
-    "vitest": "^5.1.1",
+    "vitest": "^5.1.2",
     "@tailwindcss/postcss": "^4.3.5"
   },
   "packageManager": "pnpm@10.30.3"
